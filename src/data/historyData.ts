@@ -1,7 +1,4 @@
-import { Node, Edge } from 'reactflow';
-
-export const initialNodes: Node[] = [
-  // MAIN ROOT
+export const initialNodes: any[] = [  // MAIN ROOT
   {
     id: 'modern-history-root',
     type: 'custom',
@@ -1287,7 +1284,7 @@ export const initialNodes: Node[] = [
   }
 ];
 
-export const initialEdges: Edge[] = [
+export const initialEdges: any[] = [
   // Central Root to Phases
   { id: 'e-mh-ph1', source: 'modern-history-root', target: 'phase-company-rule', animated: true, style: { stroke: '#f59e0b', strokeWidth: 3 } },
   { id: 'e-mh-ph2', source: 'modern-history-root', target: 'phase-nationalism', animated: true, style: { stroke: '#f59e0b', strokeWidth: 3 } },

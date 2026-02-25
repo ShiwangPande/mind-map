@@ -49,7 +49,7 @@ export default function TimelineView() {
         .sort((a, b) => a.sortYear - b.sortYear);
 
     return (
-        <div className="w-full h-full overflow-y-auto bg-[#0f172a] pt-32 pb-24 px-4 md:px-12 custom-scrollbar flex justify-center">
+        <div className="w-full h-full overflow-y-auto bg-[#0f172a] pt-4 md:pt-32 pb-24 px-4 md:px-12 custom-scrollbar flex justify-center">
             <div className="max-w-4xl w-full relative">
                 {/* Vertical Line */}
                 <div className="absolute left-8 top-0 bottom-0 w-px bg-slate-700/50 hidden md:block" />
@@ -65,7 +65,7 @@ export default function TimelineView() {
                                 whileInView={{ opacity: 1, scale: 1, y: 0 }}
                                 viewport={{ once: true, margin: "-40px" }}
                                 transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-                                onClick={() => setSelectedNode(event)}
+                                onClick={() => setSelectedNode(event as any)}
                                 className={`flex flex-col md:flex-row gap-6 md:gap-16 items-start group cursor-pointer w-full
                                     ${isSelected ? 'opacity-100' : 'opacity-80 hover:opacity-100'}
                                 `}
